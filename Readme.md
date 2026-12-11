@@ -73,39 +73,25 @@
 ## 🛠️ 𝗧𝗲𝗰𝗵 𝗦𝘁𝗮𝗰𝗸 & 𝗧𝗼𝗼𝗹𝘀
 
 
-### 💻 Core Languages
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:09090b,50:17112b,100:09090b&height=2&section=header" width="100%"/>
 
-<p>
-  <img src="https://techstack-generator.vercel.app/python-icon.svg" alt="Python" width="80" height="80" />
-  <img src="https://techstack-generator.vercel.app/js-icon.svg" alt="JavaScript" width="80" height="80" />
-  <img src="https://techstack-generator.vercel.app/cpp-icon.svg" alt="C++" width="80" height="80" />
-  <img src="https://techstack-generator.vercel.app/java-icon.svg" alt="Java" width="80" height="80" />
-</p>
+### ◈ PROGRAMMING LANGUAGES
 
-### 🎨 Frontend Development
+<img src="https://skillicons.dev/icons?i=js,ts,python,java,cpp&theme=dark&perline=5" />
 
-<p>
-  <img src="https://techstack-generator.vercel.app/react-icon.svg" alt="React" width="80" height="80" />
-  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,gsap,nextjs" />
-</p>
+### ◈ FRONTEND & MOBILE ENGINEERING
 
-### ⚙️ Backend & Database
+<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,bootstrap,gsap,redux,flutter&theme=dark&perline=5" />
 
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,postgresql,redis,graphql" />
-</p>
+### ◈ BACKEND & DATABASE SYSTEMS
 
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,postgres,redis,graphql,prisma&theme=dark&perline=4" />
 
-### 🧰 Tools & Technologies
+### ◈ DEVELOPMENT & ENGINEERING TOOLS
 
-<p>
-  <img src="https://techstack-generator.vercel.app/github-icon.svg" alt="GitHub" width="80" height="80" />
-  <img src="https://techstack-generator.vercel.app/restapi-icon.svg" alt="REST API" width="80" height="80" />
-  <img src="https://skillicons.dev/icons?i=git,vscode,postman,figma,jupyter,discord" />
-</p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,docker,linux,bash,jupyter&theme=dark&perline=5" />
 
 </div>
-
 
 
 
